@@ -1,0 +1,6 @@
+{
+  "name": "SAIFI CSS Digest",
+  "description": "Editorial broadsheet reader, analytics studio, exam lab, PDF digest builder, and automated test suite built on Dawn articles for CSS exam preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
